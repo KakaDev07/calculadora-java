@@ -16,7 +16,7 @@ Calculadora de terminal desenvolvida em Java para praticar conceitos fundamentai
 
 - Java
 - IntelliJ IDEA
-- 
+- Git
 
 ## Estrutura do projeto
 
